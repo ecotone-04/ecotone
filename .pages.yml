@@ -1,0 +1,48 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: site_data
+    label: إعدادات الموقع والمقالات
+    type: file
+    path: data.json
+    fields:
+      - name: home
+        label: الصفحة الرئيسية (Home)
+        type: object
+        fields:
+          - name: image
+            label: الصورة الشخصية أو الرئيسية
+            type: image
+          - name: title
+            label: العنوان الرئيسي
+            type: string
+          - name: bio
+            label: التعريف المختصر
+            type: text
+      - name: sections
+        label: الأقسام (فارغة حالياً)
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: اسم القسم
+            type: string
+      - name: posts
+        label: المقالات (فارغة حالياً)
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: عنوان المقال
+            type: string
+          - name: section
+            label: القسم التابع له
+            type: string
+          - name: cover
+            label: صورة المقال
+            type: image
+          - name: body
+            label: نص المقال
+            type: rich-text
